@@ -1,0 +1,9 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+venv/
+fast_app.py
+chroma_db/
+temp.pdf
+ai_app.py.py

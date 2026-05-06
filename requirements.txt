@@ -1,0 +1,44 @@
+# Core framework
+langchain
+langchain-community
+langchain-core
+
+# LLMs & embeddings
+langchain-mistralai
+huggingface-hub
+transformers
+sentence-transformers
+
+# Vector database
+chromadb
+
+# PDF processing
+pypdf
+pdfplumber
+
+# Text splitting & utilities
+tiktoken
+
+# Web/UI
+streamlit
+
+# Environment & config
+python-dotenv
+
+# HTTP requests
+requests
+
+# Data handling
+numpy
+pandas
+
+# Optional but useful
+faiss-cpu          # alternative vector store (faster for local)
+unstructured       # better document parsing
+beautifulsoup4     # if scraping is added later
+
+# Logging & debugging
+loguru
+
+# Async support (used internally by some libs)
+aiohttp
